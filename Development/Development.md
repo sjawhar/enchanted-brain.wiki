@@ -21,7 +21,7 @@ FUNCTION_NAME=$FUNCTION_NAME docker-compose -f docker-compose.util.yml run --rm 
 FUNCTION_NAME=$FUNCTION_NAME docker-compose -f docker-compose.util.yml run --rm pipenv run pytest [OPTIONS]
 ```
 
-### Invoking non-API Lambda functions
+### Invoking Lambda functions
 ```bash
 docker-compose -f docker-compose.development.yml run --rm invoke-lambda $EVENT_FILE $FUNCTION_NAME
 ```
