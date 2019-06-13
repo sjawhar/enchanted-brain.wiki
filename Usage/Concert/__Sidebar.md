@@ -6,7 +6,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Part 2: Color/Emotion 1](#part-2-coloremotion-1)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Part 3: Color/Emotion 2](#part-3-coloremotion-2)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Part 4: Chills](#part-4-chills)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Part 5: Intermission](#part-5-intermission)  
 &nbsp;&nbsp;[Authentication](#authentication)  
 &nbsp;&nbsp;[Websocket API](#websocket-api)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Report a choice](#report-a-choice)  
