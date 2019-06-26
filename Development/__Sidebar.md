@@ -1,4 +1,5 @@
 [**< Back**](Home)  
+[Architecture](Architecture)  
 **Development**  
 &nbsp;&nbsp;[Overview](#overview)  
 &nbsp;&nbsp;[Setting Up](#setting-up)  
@@ -8,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Running Pipfile acripts](#running-pipfile-acripts)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Invoking Lambda functions](#invoking-lambda-functions)  
 &nbsp;&nbsp;[Tips](#tips)  
+[Requirements](Requirements)  
 Usage  
 &nbsp;&nbsp;[Concert](Concert)  
 &nbsp;&nbsp;[After Concert](After-Concert)  
