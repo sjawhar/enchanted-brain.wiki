@@ -14,6 +14,7 @@
 &nbsp;&nbsp;[Data Storage](#data-storage)  
 &nbsp;&nbsp;&nbsp;&nbsp;[User choices](#user-choices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Aggregated choices](#aggregated-choices)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Event Stage](#event-stage)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Connection information](#connection-information)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Event stage](#event-stage)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Song information](#song-information)  
 [After Concert](After-Concert)  
