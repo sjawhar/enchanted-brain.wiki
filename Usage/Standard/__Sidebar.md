@@ -1,6 +1,5 @@
 [**< Back**](Home)  
-[Concert](Concert)  
-**After Concert**  
+**Standard**  
 &nbsp;&nbsp;[Requirements](#requirements)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Mental Imagery](#mental-imagery)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Color/Emotion Picker](#coloremotion-picker)  
@@ -19,3 +18,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Song information](#song-information)  
 &nbsp;&nbsp;&nbsp;&nbsp;[User choices](#user-choices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Aggregated choices](#aggregated-choices)  
+[Concert](Concert)  

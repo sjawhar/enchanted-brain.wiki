@@ -1,4 +1,5 @@
 [**< Back**](Home)  
+[Standard](Standard)  
 **Concert**  
 &nbsp;&nbsp;[Authentication](#authentication)  
 &nbsp;&nbsp;[Websocket API](#websocket-api)  
@@ -12,9 +13,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5 - Intermission and end](#5---intermission-and-end)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[User choice made (visualization)](#user-choice-made-visualization)  
 &nbsp;&nbsp;[Data Storage](#data-storage)  
-&nbsp;&nbsp;&nbsp;&nbsp;[User choices](#user-choices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Aggregated choices](#aggregated-choices)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Connection information](#connection-information)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Event stage](#event-stage)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Song information](#song-information)  
-[After Concert](After-Concert)  
