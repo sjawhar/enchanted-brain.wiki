@@ -1,8 +1,9 @@
 [**< Back**](Home)  
 [Standard](Standard)  
 **Concert**  
-&nbsp;&nbsp;[Authentication](#authentication)  
+&nbsp;&nbsp;[Mobile Client Configuration](#mobile-client-configuration)  
 &nbsp;&nbsp;[Websocket API](#websocket-api)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Authentication](#authentication)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Connecting](#connecting)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Reporting a choice](#reporting-a-choice)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Event Stages](#event-stages)  
@@ -17,3 +18,4 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Connection information](#connection-information)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Event stage](#event-stage)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Song information](#song-information)  
+[MTurk](MTurk)  
